@@ -1,0 +1,144 @@
+about:
+  description: "Simple, expressive & portable programming language for efficient scripting"
+  license: MIT
+  homepage: http://arturo-lang.io
+  head: 1b721f8
+  archived: false
+  latestVersion: "v0.10.0"
+  latestRelease: "v0.10.0"
+  latestPrerelease: "v0.9.82-pre2"
+  collectedAt: 2026-12-03T00:26:46Z
+timeline:
+  created: 2019-09-22
+  lastCommit: 2026-12-02
+  lastVersion: 2026-01-15
+  lastRelease: 2026-01-15
+  lastPrerelease: 2023-02-08
+popularity:
+  star: 894
+  watcher: 19
+  fork: 39
+  release: 26
+  contributor: 20
+  pullRequest: 938
+  issue: 1813
+language:
+  C: 18907118
+  Nim: 2718717
+  C++: 991109
+  Batchfile: 10772
+  Shell: 7834
+  JavaScript: 7202
+  Objective-C: 6627
+  Roff: 3926
+  HTML: 1561
+  ReScript: 121
+totalBytes: 22654987
+recent:
+  last30d:
+    since: 2026-11-03
+    release: 0
+    mergedPR: 133
+    openPR: 4
+    closedIssue: 212
+    openIssue: 162
+    commit: 947
+  last60d:
+    since: 2026-10-04
+    release: 0
+    mergedPR: 147
+    openPR: 5
+    closedIssue: 217
+    openIssue: 163
+    commit: 1055
+  last90d:
+    since: 2026-09-04
+    release: 0
+    mergedPR: 149
+    openPR: 5
+    closedIssue: 217
+    openIssue: 163
+    commit: 1059
+  last180d:
+    since: 2026-06-06
+    release: 0
+    mergedPR: 149
+    openPR: 5
+    closedIssue: 218
+    openIssue: 163
+    commit: 1059
+  last360d:
+    since: 2025-12-08
+    release: 1
+    mergedPR: 225
+    openPR: 9
+    closedIssue: 275
+    openIssue: 192
+    commit: 2572
+  last720d:
+    since: 2024-12-13
+    release: 1
+    mergedPR: 330
+    openPR: 9
+    closedIssue: 348
+    openIssue: 235
+    commit: 4119
+total:
+  release: 26
+  mergedPR: 870
+  openPR: 11
+  closedIssue: 1355
+  openIssue: 458
+  commit: 38615
+---
+path: /home/runner/.x-repo/github.com/arturo-lang/arturo
+collectedAt: 2026-12-03T00:26:58Z
+loc:
+  Nim:
+    code: 37615
+    comments: 6332
+    blanks: 6343
+    files: 115
+  ReScript:
+    code: 5449
+    comments: 0
+    blanks: 1386
+    files: 88
+  Sh:
+    code: 212
+    comments: 27
+    blanks: 56
+    files: 7
+  JavaScript:
+    code: 140
+    comments: 59
+    blanks: 23
+    files: 3
+  Html:
+    code: 35
+    comments: 0
+    blanks: 0
+    files: 1
+  ModuleDef:
+    code: 4
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 495
+    blanks: 214
+    files: 6
+  Text:
+    code: 0
+    comments: 6
+    blanks: 0
+    files: 6
+total:
+  code: 43481
+  comments: 6920
+  blanks: 8022
+  files: 227
+---
+
+---
