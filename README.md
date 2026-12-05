@@ -14,12 +14,12 @@ x install arturo
 
 ## Code insight
 
-Total: **45,075** lines of code across **224** files in the top 5 languages.
+Total: **45,380** lines of code across **224** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Nim | 38,896 | 6,560 | 6,557 | 117 |
-| ReScript | 5,788 | 0 | 1,442 | 96 |
+| Nim | 39,164 | 6,582 | 6,576 | 117 |
+| ReScript | 5,825 | 0 | 1,442 | 96 |
 | Sh | 212 | 27 | 56 | 7 |
 | JavaScript | 140 | 59 | 23 | 3 |
 | Html | 35 | 0 | 0 | 1 |
@@ -38,22 +38,22 @@ Total: **45,075** lines of code across **224** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 894 · **Forks**: 39 · **Open issues**: 1,816 · **Contributors**: 20
+- **Stars**: 895 · **Forks**: 39 · **Open issues**: 1,816 · **Contributors**: 20
 
 ## Totals (cumulative)
 
-- **Releases**: 26 · **Merged PRs**: 880 · **Open PRs**: 9 · **Closed issues**: 1410 · **Open issues**: 406 · **Commits**: 38858
+- **Releases**: 26 · **Merged PRs**: 894 · **Open PRs**: 12 · **Closed issues**: 1411 · **Open issues**: 405 · **Commits**: 38940
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 143 | 2 | 233 | 144 | 1190 |
-| last60d | 2026-10-05 | 0 | 157 | 3 | 238 | 145 | 1298 |
-| 90d | 2026-09-05 | 0 | 159 | 3 | 238 | 145 | 1302 |
-| last180d | 2026-06-07 | 0 | 159 | 3 | 239 | 145 | 1302 |
-| 360d | 2025-12-09 | 1 | 235 | 7 | 301 | 169 | 2815 |
-| last720d | 2024-12-14 | 1 | 339 | 7 | 378 | 207 | 4332 |
+| 30d | 2026-11-05 | 0 | 150 | 5 | 234 | 143 | 1270 |
+| last60d | 2026-10-06 | 0 | 171 | 6 | 239 | 144 | 1378 |
+| 90d | 2026-09-06 | 0 | 173 | 6 | 239 | 144 | 1382 |
+| last180d | 2026-06-08 | 0 | 173 | 6 | 240 | 144 | 1382 |
+| 360d | 2025-12-10 | 1 | 248 | 10 | 302 | 168 | 2895 |
+| last720d | 2024-12-15 | 1 | 353 | 10 | 379 | 206 | 4387 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for arturo lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T03:36:45Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:55:46Z._
