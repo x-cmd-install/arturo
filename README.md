@@ -14,12 +14,12 @@ x install arturo
 
 ## Code insight
 
-Total: **48,146** lines of code across **246** files in the top 5 languages.
+Total: **49,158** lines of code across **248** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Nim | 41,515 | 7,059 | 6,885 | 124 |
-| ReScript | 6,220 | 0 | 1,588 | 111 |
+| Nim | 42,386 | 7,241 | 7,021 | 125 |
+| ReScript | 6,361 | 0 | 1,600 | 112 |
 | Sh | 224 | 27 | 57 | 7 |
 | JavaScript | 140 | 59 | 23 | 3 |
 | Html | 35 | 0 | 0 | 1 |
@@ -32,28 +32,28 @@ Total: **48,146** lines of code across **246** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.10.0` (2026-01-15)
-- **Last commit**: 2026-12-10
+- **Latest**: `v0.11.0-rc1` (2026-01-15)
+- **Last commit**: 2026-12-11
 - **Assets in release**: 15
 
 ## Popularity
 
-- **Stars**: 897 · **Forks**: 40 · **Open issues**: 1,819 · **Contributors**: 21
+- **Stars**: 898 · **Forks**: 40 · **Open issues**: 1,819 · **Contributors**: 21
 
 ## Totals (cumulative)
 
-- **Releases**: 26 · **Merged PRs**: 948 · **Open PRs**: 10 · **Closed issues**: 1444 · **Open issues**: 375 · **Commits**: 39432
+- **Releases**: 27 · **Merged PRs**: 962 · **Open PRs**: 13 · **Closed issues**: 1476 · **Open issues**: 343 · **Commits**: 39596
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 194 | 4 | 258 | 122 | 1520 |
-| last60d | 2026-10-11 | 0 | 225 | 5 | 263 | 123 | 1870 |
-| 90d | 2026-09-11 | 0 | 225 | 5 | 263 | 123 | 1870 |
-| last180d | 2026-06-13 | 0 | 227 | 5 | 264 | 123 | 1874 |
-| 360d | 2025-12-15 | 1 | 301 | 8 | 325 | 145 | 3109 |
-| last720d | 2024-12-20 | 1 | 405 | 8 | 402 | 182 | 4824 |
+| 30d | 2026-11-11 | 1 | 208 | 7 | 274 | 106 | 1589 |
+| last60d | 2026-10-12 | 1 | 239 | 8 | 279 | 107 | 1939 |
+| 90d | 2026-09-12 | 1 | 239 | 8 | 279 | 107 | 1939 |
+| last180d | 2026-06-14 | 1 | 241 | 8 | 280 | 107 | 1943 |
+| 360d | 2025-12-16 | 2 | 315 | 11 | 345 | 125 | 3178 |
+| last720d | 2024-12-21 | 2 | 419 | 11 | 423 | 161 | 4988 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for arturo lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T17:02:55Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T17:05:07Z._
