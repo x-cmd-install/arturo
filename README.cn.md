@@ -32,57 +32,57 @@ x install arturo
 
 ## 发布
 
-- **最新版本**: `v0.11.0` (2026-12-12)
-- **最近提交**: 2026-12-17
+- **最新版本**: `v0.11.1` (2026-12-19)
+- **最近提交**: 2026-12-19
 - **Release 含资产**: 24 个
 
 ## 流行度
 
-- **Star**: 901 · **Fork**: 41 · **开放 issue**: 1,828 · **贡献者**: 22
+- **Star**: 902 · **Fork**: 41 · **开放 issue**: 1,828 · **贡献者**: 22
 
 ## 累计统计
 
-- **发布数**: 27 · **已合并 PR**: 1030 · **开放 PR**: 8 · **已关闭 issue**: 1500 · **开放 issue**: 328 · **提交数**: 39917
+- **发布数**: 28 · **已合并 PR**: 1030 · **开放 PR**: 9 · **已关闭 issue**: 1500 · **开放 issue**: 328 · **提交数**: 39919
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 1 | 222 | 2 | 42 | 14 | 1639 |
-| last60d | 2026-10-20 | 1 | 307 | 3 | 299 | 96 | 2260 |
-| 90d | 2026-09-20 | 1 | 307 | 3 | 299 | 96 | 2260 |
-| last180d | 2026-06-22 | 1 | 309 | 3 | 300 | 96 | 2264 |
-| 360d | 2025-12-24 | 2 | 373 | 6 | 331 | 108 | 3303 |
-| last720d | 2024-12-29 | 2 | 486 | 6 | 445 | 148 | 5296 |
+| 30d | 2026-11-20 | 2 | 213 | 3 | 40 | 14 | 1482 |
+| last60d | 2026-10-21 | 2 | 306 | 4 | 299 | 96 | 2246 |
+| 90d | 2026-09-21 | 2 | 307 | 4 | 299 | 96 | 2262 |
+| last180d | 2026-06-23 | 2 | 309 | 4 | 300 | 96 | 2266 |
+| 360d | 2025-12-25 | 3 | 373 | 7 | 331 | 108 | 3220 |
+| last720d | 2024-12-30 | 3 | 485 | 7 | 445 | 147 | 5298 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [arturo-0.11.0-freebsd-amd64-ui.zip](https://github.com/arturo-lang/arturo/releases/download/v0.11.0/arturo-0.11.0-freebsd-amd64-ui.zip) | 4.1 MiB | `other` |
-| [arturo-0.11.0-freebsd-amd64.zip](https://github.com/arturo-lang/arturo/releases/download/v0.11.0/arturo-0.11.0-freebsd-amd64.zip) | 4.0 MiB | `other` |
-| [arturo-0.11.0-freebsd-arm64-ui.zip](https://github.com/arturo-lang/arturo/releases/download/v0.11.0/arturo-0.11.0-freebsd-arm64-ui.zip) | 3.8 MiB | `other` |
-| [arturo-0.11.0-freebsd-arm64.zip](https://github.com/arturo-lang/arturo/releases/download/v0.11.0/arturo-0.11.0-freebsd-arm64.zip) | 3.7 MiB | `other` |
-| [arturo-0.11.0-linux-amd64-legacy.zip](https://github.com/arturo-lang/arturo/releases/download/v0.11.0/arturo-0.11.0-linux-amd64-legacy.zip) | 3.9 MiB | `native/linux/x64` |
-| [arturo-0.11.0-linux-amd64-musl.zip](https://github.com/arturo-lang/arturo/releases/download/v0.11.0/arturo-0.11.0-linux-amd64-musl.zip) | 4.3 MiB | `native/linux/x64/musl` |
-| [arturo-0.11.0-linux-amd64-ui-legacy.zip](https://github.com/arturo-lang/arturo/releases/download/v0.11.0/arturo-0.11.0-linux-amd64-ui-legacy.zip) | 4.0 MiB | `native/linux/x64` |
-| [arturo-0.11.0-linux-amd64-ui.zip](https://github.com/arturo-lang/arturo/releases/download/v0.11.0/arturo-0.11.0-linux-amd64-ui.zip) | 4.3 MiB | `native/linux/x64` |
-| [arturo-0.11.0-linux-amd64.zip](https://github.com/arturo-lang/arturo/releases/download/v0.11.0/arturo-0.11.0-linux-amd64.zip) | 4.2 MiB | `native/linux/x64` |
-| [arturo-0.11.0-linux-arm64-legacy.zip](https://github.com/arturo-lang/arturo/releases/download/v0.11.0/arturo-0.11.0-linux-arm64-legacy.zip) | 3.6 MiB | `native/linux/arm64` |
-| [arturo-0.11.0-linux-arm64-musl.zip](https://github.com/arturo-lang/arturo/releases/download/v0.11.0/arturo-0.11.0-linux-arm64-musl.zip) | 4.1 MiB | `native/linux/arm64/musl` |
-| [arturo-0.11.0-linux-arm64-ui-legacy.zip](https://github.com/arturo-lang/arturo/releases/download/v0.11.0/arturo-0.11.0-linux-arm64-ui-legacy.zip) | 3.8 MiB | `native/linux/arm64` |
-| [arturo-0.11.0-linux-arm64-ui.zip](https://github.com/arturo-lang/arturo/releases/download/v0.11.0/arturo-0.11.0-linux-arm64-ui.zip) | 4.0 MiB | `native/linux/arm64` |
-| [arturo-0.11.0-linux-arm64.zip](https://github.com/arturo-lang/arturo/releases/download/v0.11.0/arturo-0.11.0-linux-arm64.zip) | 3.8 MiB | `native/linux/arm64` |
-| [arturo-0.11.0-macos-amd64-ui.zip](https://github.com/arturo-lang/arturo/releases/download/v0.11.0/arturo-0.11.0-macos-amd64-ui.zip) | 4.2 MiB | `native/darwin/x64` |
-| [arturo-0.11.0-macos-amd64.zip](https://github.com/arturo-lang/arturo/releases/download/v0.11.0/arturo-0.11.0-macos-amd64.zip) | 4.1 MiB | `native/darwin/x64` |
-| [arturo-0.11.0-macos-arm64-ui.zip](https://github.com/arturo-lang/arturo/releases/download/v0.11.0/arturo-0.11.0-macos-arm64-ui.zip) | 3.6 MiB | `native/darwin/arm64` |
-| [arturo-0.11.0-macos-arm64.zip](https://github.com/arturo-lang/arturo/releases/download/v0.11.0/arturo-0.11.0-macos-arm64.zip) | 3.6 MiB | `native/darwin/arm64` |
-| [arturo-0.11.0-web-js.zip](https://github.com/arturo-lang/arturo/releases/download/v0.11.0/arturo-0.11.0-web-js.zip) | 982.5 KiB | `other` |
-| [arturo-0.11.0-windows-amd64-ui.zip](https://github.com/arturo-lang/arturo/releases/download/v0.11.0/arturo-0.11.0-windows-amd64-ui.zip) | 4.9 MiB | `native/win/x64` |
-| [arturo-0.11.0-windows-amd64.zip](https://github.com/arturo-lang/arturo/releases/download/v0.11.0/arturo-0.11.0-windows-amd64.zip) | 4.3 MiB | `native/win/x64` |
-| [arturo-0.11.0-windows-arm64-ui.zip](https://github.com/arturo-lang/arturo/releases/download/v0.11.0/arturo-0.11.0-windows-arm64-ui.zip) | 4.0 MiB | `native/win/arm64` |
-| [arturo-0.11.0-windows-arm64.zip](https://github.com/arturo-lang/arturo/releases/download/v0.11.0/arturo-0.11.0-windows-arm64.zip) | 3.7 MiB | `native/win/arm64` |
-| [SHA256SUMS](https://github.com/arturo-lang/arturo/releases/download/v0.11.0/SHA256SUMS) | 2.2 KiB | `other` |
+| [arturo-0.11.1-freebsd-amd64-ui.zip](https://github.com/arturo-lang/arturo/releases/download/v0.11.1/arturo-0.11.1-freebsd-amd64-ui.zip) | 4.1 MiB | `other` |
+| [arturo-0.11.1-freebsd-amd64.zip](https://github.com/arturo-lang/arturo/releases/download/v0.11.1/arturo-0.11.1-freebsd-amd64.zip) | 4.0 MiB | `other` |
+| [arturo-0.11.1-freebsd-arm64-ui.zip](https://github.com/arturo-lang/arturo/releases/download/v0.11.1/arturo-0.11.1-freebsd-arm64-ui.zip) | 3.8 MiB | `other` |
+| [arturo-0.11.1-freebsd-arm64.zip](https://github.com/arturo-lang/arturo/releases/download/v0.11.1/arturo-0.11.1-freebsd-arm64.zip) | 3.7 MiB | `other` |
+| [arturo-0.11.1-linux-amd64-legacy.zip](https://github.com/arturo-lang/arturo/releases/download/v0.11.1/arturo-0.11.1-linux-amd64-legacy.zip) | 3.9 MiB | `native/linux/x64` |
+| [arturo-0.11.1-linux-amd64-musl.zip](https://github.com/arturo-lang/arturo/releases/download/v0.11.1/arturo-0.11.1-linux-amd64-musl.zip) | 4.3 MiB | `native/linux/x64/musl` |
+| [arturo-0.11.1-linux-amd64-ui-legacy.zip](https://github.com/arturo-lang/arturo/releases/download/v0.11.1/arturo-0.11.1-linux-amd64-ui-legacy.zip) | 4.0 MiB | `native/linux/x64` |
+| [arturo-0.11.1-linux-amd64-ui.zip](https://github.com/arturo-lang/arturo/releases/download/v0.11.1/arturo-0.11.1-linux-amd64-ui.zip) | 4.3 MiB | `native/linux/x64` |
+| [arturo-0.11.1-linux-amd64.zip](https://github.com/arturo-lang/arturo/releases/download/v0.11.1/arturo-0.11.1-linux-amd64.zip) | 4.2 MiB | `native/linux/x64` |
+| [arturo-0.11.1-linux-arm64-legacy.zip](https://github.com/arturo-lang/arturo/releases/download/v0.11.1/arturo-0.11.1-linux-arm64-legacy.zip) | 3.6 MiB | `native/linux/arm64` |
+| [arturo-0.11.1-linux-arm64-musl.zip](https://github.com/arturo-lang/arturo/releases/download/v0.11.1/arturo-0.11.1-linux-arm64-musl.zip) | 4.1 MiB | `native/linux/arm64/musl` |
+| [arturo-0.11.1-linux-arm64-ui-legacy.zip](https://github.com/arturo-lang/arturo/releases/download/v0.11.1/arturo-0.11.1-linux-arm64-ui-legacy.zip) | 3.8 MiB | `native/linux/arm64` |
+| [arturo-0.11.1-linux-arm64-ui.zip](https://github.com/arturo-lang/arturo/releases/download/v0.11.1/arturo-0.11.1-linux-arm64-ui.zip) | 4.0 MiB | `native/linux/arm64` |
+| [arturo-0.11.1-linux-arm64.zip](https://github.com/arturo-lang/arturo/releases/download/v0.11.1/arturo-0.11.1-linux-arm64.zip) | 3.8 MiB | `native/linux/arm64` |
+| [arturo-0.11.1-macos-amd64-ui.zip](https://github.com/arturo-lang/arturo/releases/download/v0.11.1/arturo-0.11.1-macos-amd64-ui.zip) | 4.3 MiB | `native/darwin/x64` |
+| [arturo-0.11.1-macos-amd64.zip](https://github.com/arturo-lang/arturo/releases/download/v0.11.1/arturo-0.11.1-macos-amd64.zip) | 4.2 MiB | `native/darwin/x64` |
+| [arturo-0.11.1-macos-arm64-ui.zip](https://github.com/arturo-lang/arturo/releases/download/v0.11.1/arturo-0.11.1-macos-arm64-ui.zip) | 3.7 MiB | `native/darwin/arm64` |
+| [arturo-0.11.1-macos-arm64.zip](https://github.com/arturo-lang/arturo/releases/download/v0.11.1/arturo-0.11.1-macos-arm64.zip) | 3.6 MiB | `native/darwin/arm64` |
+| [arturo-0.11.1-web-js.zip](https://github.com/arturo-lang/arturo/releases/download/v0.11.1/arturo-0.11.1-web-js.zip) | 1.1 MiB | `other` |
+| [arturo-0.11.1-windows-amd64-ui.zip](https://github.com/arturo-lang/arturo/releases/download/v0.11.1/arturo-0.11.1-windows-amd64-ui.zip) | 4.8 MiB | `native/win/x64` |
+| [arturo-0.11.1-windows-amd64.zip](https://github.com/arturo-lang/arturo/releases/download/v0.11.1/arturo-0.11.1-windows-amd64.zip) | 4.3 MiB | `native/win/x64` |
+| [arturo-0.11.1-windows-arm64-ui.zip](https://github.com/arturo-lang/arturo/releases/download/v0.11.1/arturo-0.11.1-windows-arm64-ui.zip) | 4.0 MiB | `native/win/arm64` |
+| [arturo-0.11.1-windows-arm64.zip](https://github.com/arturo-lang/arturo/releases/download/v0.11.1/arturo-0.11.1-windows-arm64.zip) | 3.8 MiB | `native/win/arm64` |
+| [SHA256SUMS](https://github.com/arturo-lang/arturo/releases/download/v0.11.1/SHA256SUMS) | 2.2 KiB | `other` |
 
 ## 改进这些数据
 
@@ -93,4 +93,4 @@ arturo 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261219.yml` · 2026-12-19T06:16:31Z._
+_数据快照: `data/card/261220.yml` · 2026-12-20T05:43:16Z._
