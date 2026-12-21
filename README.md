@@ -48,12 +48,12 @@ Total: **49,989** lines of code across **251** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 2 | 213 | 3 | 40 | 14 | 1482 |
-| last60d | 2026-10-21 | 2 | 306 | 4 | 299 | 96 | 2246 |
-| 90d | 2026-09-21 | 2 | 307 | 4 | 299 | 96 | 2262 |
-| last180d | 2026-06-23 | 2 | 309 | 4 | 300 | 96 | 2266 |
-| 360d | 2025-12-25 | 3 | 373 | 7 | 331 | 108 | 3220 |
-| last720d | 2024-12-30 | 3 | 485 | 7 | 445 | 147 | 5298 |
+| 30d | 2026-11-21 | 2 | 211 | 3 | 40 | 14 | 1482 |
+| last60d | 2026-10-22 | 2 | 304 | 4 | 299 | 96 | 2246 |
+| 90d | 2026-09-22 | 2 | 307 | 4 | 299 | 96 | 2262 |
+| last180d | 2026-06-24 | 2 | 309 | 4 | 300 | 96 | 2266 |
+| 360d | 2025-12-26 | 3 | 371 | 7 | 330 | 107 | 3220 |
+| last720d | 2024-12-31 | 3 | 485 | 7 | 445 | 146 | 5260 |
 
 ## Release assets
 
@@ -93,4 +93,4 @@ Install metadata for arturo lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:43:15Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:30:03Z._
