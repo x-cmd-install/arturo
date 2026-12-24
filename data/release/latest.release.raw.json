@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 4187813,
       "digest": "sha256:3137bf6e883042ca81b9e81a741720ddcc687c3dfd2c55841e5447ca83b9f31b",
-      "download_count": 19,
+      "download_count": 21,
       "created_at": "2026-12-19T18:17:27Z",
       "updated_at": "2026-12-19T18:17:28Z",
       "browser_download_url": "https://github.com/arturo-lang/arturo/releases/download/v0.11.1/arturo-0.11.1-freebsd-amd64.zip"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 4475113,
       "digest": "sha256:4c6e96de0716cded5d9792162efe675de817783821214ea191cde074a000b9d9",
-      "download_count": 12,
+      "download_count": 13,
       "created_at": "2026-12-19T18:17:28Z",
       "updated_at": "2026-12-19T18:17:29Z",
       "browser_download_url": "https://github.com/arturo-lang/arturo/releases/download/v0.11.1/arturo-0.11.1-linux-amd64-musl.zip"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 4364019,
       "digest": "sha256:573128e4b39b033467d92bc4c174ce43b6e3cd171acf5df511cabca13ede5956",
-      "download_count": 135,
+      "download_count": 181,
       "created_at": "2026-12-19T18:17:28Z",
       "updated_at": "2026-12-19T18:17:29Z",
       "browser_download_url": "https://github.com/arturo-lang/arturo/releases/download/v0.11.1/arturo-0.11.1-linux-amd64.zip"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 4001497,
       "digest": "sha256:7c2d0424e62f86695d18f68f86d660a6c6f504920ccdcd4d84f5fd3565b4f9b9",
-      "download_count": 19,
+      "download_count": 28,
       "created_at": "2026-12-19T18:17:29Z",
       "updated_at": "2026-12-19T18:17:30Z",
       "browser_download_url": "https://github.com/arturo-lang/arturo/releases/download/v0.11.1/arturo-0.11.1-linux-arm64.zip"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 4361967,
       "digest": "sha256:ef87a0bfd08783ea73765e90a6b0dbbb482123bf5116eb6278e086f1c2c9ea3d",
-      "download_count": 22,
+      "download_count": 32,
       "created_at": "2026-12-19T18:17:30Z",
       "updated_at": "2026-12-19T18:17:31Z",
       "browser_download_url": "https://github.com/arturo-lang/arturo/releases/download/v0.11.1/arturo-0.11.1-macos-amd64.zip"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 3763405,
       "digest": "sha256:4960a0fc64c0ac8e29cdf95c3752b8196c397d72f9f8c0fcf1945def356e9cd1",
-      "download_count": 28,
+      "download_count": 32,
       "created_at": "2026-12-19T18:17:31Z",
       "updated_at": "2026-12-19T18:17:32Z",
       "browser_download_url": "https://github.com/arturo-lang/arturo/releases/download/v0.11.1/arturo-0.11.1-macos-arm64.zip"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 4481261,
       "digest": "sha256:43918adb539a9a0cf571cca00e8491e52ed0394dd692b5d0e02bb9dc9bd0e3d7",
-      "download_count": 129,
+      "download_count": 154,
       "created_at": "2026-12-19T18:17:32Z",
       "updated_at": "2026-12-19T18:17:33Z",
       "browser_download_url": "https://github.com/arturo-lang/arturo/releases/download/v0.11.1/arturo-0.11.1-windows-amd64.zip"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 3933107,
       "digest": "sha256:de0bcea5c189cf32c673eddaa630113a17596964cff236c4d257c128e42526ec",
-      "download_count": 20,
+      "download_count": 21,
       "created_at": "2026-12-19T18:17:32Z",
       "updated_at": "2026-12-19T18:17:33Z",
       "browser_download_url": "https://github.com/arturo-lang/arturo/releases/download/v0.11.1/arturo-0.11.1-windows-arm64.zip"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 2287,
       "digest": "sha256:b7252bcf92a778e8961beca1bf81ad5b59552640f5dde35f90a960fd972db1f5",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-19T18:17:27Z",
       "updated_at": "2026-12-19T18:17:27Z",
       "browser_download_url": "https://github.com/arturo-lang/arturo/releases/download/v0.11.1/SHA256SUMS"
