@@ -33,27 +33,27 @@ Total: **50,326** lines of code across **255** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.11.1` (2026-12-19)
-- **Last commit**: 2026-12-26
+- **Last commit**: 2026-12-27
 - **Assets in release**: 24
 
 ## Popularity
 
-- **Stars**: 903 · **Forks**: 41 · **Open issues**: 1,840 · **Contributors**: 22
+- **Stars**: 903 · **Forks**: 41 · **Open issues**: 1,840 · **Contributors**: 23
 
 ## Totals (cumulative)
 
-- **Releases**: 28 · **Merged PRs**: 1048 · **Open PRs**: 9 · **Closed issues**: 1503 · **Open issues**: 337 · **Commits**: 40009
+- **Releases**: 28 · **Merged PRs**: 1049 · **Open PRs**: 8 · **Closed issues**: 1503 · **Open issues**: 337 · **Commits**: 40011
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 2 | 211 | 3 | 37 | 25 | 1082 |
-| last60d | 2026-10-28 | 2 | 322 | 5 | 300 | 107 | 2310 |
-| 90d | 2026-09-28 | 2 | 325 | 5 | 300 | 107 | 2352 |
-| last180d | 2026-06-30 | 2 | 327 | 5 | 301 | 107 | 2356 |
-| 360d | 2026-01-01 | 3 | 384 | 7 | 327 | 113 | 3253 |
-| last720d | 2025-01-06 | 3 | 500 | 7 | 445 | 156 | 5343 |
+| 30d | 2026-11-28 | 2 | 207 | 2 | 37 | 25 | 1084 |
+| last60d | 2026-10-29 | 2 | 323 | 4 | 300 | 107 | 2312 |
+| 90d | 2026-09-29 | 2 | 326 | 4 | 300 | 107 | 2354 |
+| last180d | 2026-07-01 | 2 | 328 | 4 | 301 | 107 | 2358 |
+| 360d | 2026-01-02 | 3 | 385 | 6 | 325 | 113 | 3255 |
+| last720d | 2025-01-07 | 3 | 501 | 6 | 445 | 156 | 5344 |
 
 ## Release assets
 
@@ -93,4 +93,4 @@ Install metadata for arturo lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:49:45Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:29:47Z._
