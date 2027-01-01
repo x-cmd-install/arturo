@@ -38,22 +38,22 @@ Total: **50,326** lines of code across **255** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 904 · **Forks**: 41 · **Open issues**: 1,851 · **Contributors**: 23
+- **Stars**: 903 · **Forks**: 41 · **Open issues**: 1,851 · **Contributors**: 23
 
 ## Totals (cumulative)
 
-- **Releases**: 28 · **Merged PRs**: 1049 · **Open PRs**: 8 · **Closed issues**: 1503 · **Open issues**: 348 · **Commits**: 40011
+- **Releases**: 28 · **Merged PRs**: 1049 · **Open PRs**: 8 · **Closed issues**: 1504 · **Open issues**: 347 · **Commits**: 40011
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 2 | 180 | 2 | 14 | 25 | 1084 |
-| last60d | 2026-11-01 | 2 | 323 | 4 | 300 | 118 | 2312 |
-| 90d | 2026-10-02 | 2 | 326 | 4 | 300 | 118 | 2354 |
-| last180d | 2026-07-04 | 2 | 328 | 4 | 301 | 118 | 2358 |
-| 360d | 2026-01-05 | 3 | 382 | 6 | 325 | 124 | 3255 |
-| last720d | 2025-01-10 | 3 | 501 | 6 | 445 | 166 | 5344 |
+| 30d | 2026-12-02 | 2 | 176 | 2 | 13 | 25 | 1084 |
+| last60d | 2026-11-02 | 2 | 321 | 4 | 300 | 118 | 2312 |
+| 90d | 2026-10-03 | 2 | 326 | 4 | 300 | 118 | 2354 |
+| last180d | 2026-07-05 | 2 | 328 | 4 | 301 | 118 | 2358 |
+| 360d | 2026-01-06 | 3 | 381 | 6 | 325 | 124 | 3255 |
+| last720d | 2025-01-11 | 3 | 501 | 6 | 446 | 165 | 5344 |
 
 ## Release assets
 
@@ -93,4 +93,4 @@ Install metadata for arturo lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:30:38Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:59:40Z._
